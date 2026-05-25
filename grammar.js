@@ -41,7 +41,7 @@ module.exports = grammar({
       ));
     },
 
-    string: _ => token(seq('"', /[^"\n]*/, '"')),
+    string: $ => seq('"', alias(/[^"\n]*/, $.string_content), '"'),
     identifier: _ => /[a-zA-Z_\/][a-zA-Z0-9_\/]*/,
     comment: _ => token(seq('#', /[^\n]*/)),
   },
