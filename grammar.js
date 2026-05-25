@@ -11,13 +11,11 @@ module.exports = grammar({
 
   externals: $ => [$._newline],
 
-  word: $ => $.identifier,
-
   rules: {
-    data_file: $ => repeat(choice(
-      seq($.data_line, $._newline),
-      $._newline,
-    )),
+    data_file: $ => seq(
+      repeat(seq(optional($.data_line), $._newline)),
+      optional($.data_line),
+    ),
 
     data_line: $ => seq(
       repeat1(choice($.number, $.string, $.identifier)),
@@ -42,7 +40,7 @@ module.exports = grammar({
     },
 
     string: $ => seq('"', alias(/[^"\n]*/, $.string_content), '"'),
-    identifier: _ => /[a-zA-Z_\/][a-zA-Z0-9_\/]*/,
+    identifier: _ => /[a-zA-Z_][a-zA-Z0-9_]*/,
     comment: _ => token(seq('#', /[^\n]*/)),
   },
 });

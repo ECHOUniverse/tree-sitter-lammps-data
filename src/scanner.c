@@ -11,6 +11,5 @@ bool tree_sitter_lammps_data_external_scanner_scan(void *payload, TSLexer *lexer
   (void)payload;
   if (!valid_symbols[0]) return false;
   if (lexer->lookahead == '\n') { lexer->advance(lexer, false); lexer->result_symbol = 0; return true; }
-  if (lexer->eof(lexer)) { lexer->result_symbol = 0; return true; }
   return false;
 }
