@@ -1,0 +1,1 @@
+/tmp/tree-sitter-lammps-data/target/debug/libtree_sitter_lammps_data.rlib: /tmp/tree-sitter-lammps-data/bindings/rust/build.rs /tmp/tree-sitter-lammps-data/bindings/rust/lib.rs /tmp/tree-sitter-lammps-data/queries/highlights.scm /tmp/tree-sitter-lammps-data/src/node-types.json /tmp/tree-sitter-lammps-data/src/parser.c /tmp/tree-sitter-lammps-data/src/scanner.c

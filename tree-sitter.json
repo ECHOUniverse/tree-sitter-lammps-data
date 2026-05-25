@@ -1,0 +1,14 @@
+{
+  "grammars": [{
+    "name": "lammps_data",
+    "scope": "source.lammps-data",
+    "file-types": ["data", "lmp"],
+    "highlights": "queries/highlights.scm"
+  }],
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Tree-sitter parser for LAMMPS molecular dynamics data files",
+    "authors": [{"name": "ECHOUniverse"}],
+    "links": {"repository": "https://github.com/ECHOUniverse/tree-sitter-lammps-data"}
+  }
+}

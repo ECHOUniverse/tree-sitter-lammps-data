@@ -1,0 +1,22 @@
+[package]
+name = "tree-sitter-lammps-data"
+version = "0.1.0"
+edition = "2021"
+description = "LAMMPS data file grammar for the tree-sitter parsing library"
+license = "MIT"
+repository = "https://github.com/ECHOUniverse/tree-sitter-lammps-data"
+build = "bindings/rust/build.rs"
+include = ["bindings/rust/*", "grammar.js", "queries/*", "src/*"]
+
+[lib]
+name = "tree_sitter_lammps_data"
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[dev-dependencies]
+tree-sitter = "0.24"
+
+[build-dependencies]
+cc = "1.0"

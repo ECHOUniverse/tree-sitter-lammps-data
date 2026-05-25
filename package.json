@@ -1,0 +1,15 @@
+{
+  "name": "tree-sitter-lammps-data",
+  "version": "0.1.0",
+  "description": "Tree-sitter parser for LAMMPS molecular dynamics data files",
+  "main": "bindings/node",
+  "scripts": {
+    "build": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "author": "ECHOUniverse",
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.24.0"
+  }
+}
